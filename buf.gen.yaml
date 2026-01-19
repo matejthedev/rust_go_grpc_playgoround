@@ -1,0 +1,16 @@
+version: v2
+plugins:
+  # Go protobuf
+  - remote: buf.build/protocolbuffers/go
+    out: go-greeter/gen
+    opt: paths=source_relative
+  # Go gRPC
+  - remote: buf.build/grpc/go
+    out: go-greeter/gen
+    opt: paths=source_relative
+  # Rust protobuf (prost)
+  - remote: buf.build/community/neoeinstein-prost
+    out: rust-greeter/gen
+  # Rust gRPC (tonic)
+  - remote: buf.build/community/neoeinstein-tonic
+    out: rust-greeter/gen

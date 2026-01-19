@@ -1,0 +1,26 @@
+# Generated code
+go-greeter/gen/
+rust-greeter/gen/
+
+# Go
+go-greeter/go-greeter
+
+# Rust
+rust-greeter/target/
+
+# Nix
+result
+.direnv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+.claude
+
+# OS
+.DS_Store
+Thumbs.db
